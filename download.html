@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download · Replay Viewer</title>
+<meta name="claude:search" content="A download page for a desktop replay viewer, with buttons for macOS, Windows and Linux builds that link to GitHub releases, and a list of requirements. Blocky game-menu styling with pixel fonts, stone buttons and original pixel art.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html" data-sprite="lemon"><span data-name>Replay Viewer</span></a>
+  <nav>
+    <a class="btn" href="index.html">Home</a>
+    <a class="btn" href="download.html" aria-current="page">Download</a>
+    <a class="btn" href="#" data-gh>GitHub</a>
+    <button class="btn mute" type="button" aria-label="Turn sounds off"></button>
+  </nav>
+</div></header>
+<main>
+
+<section class="hero" style="padding-bottom:10px"><div class="wrap" style="display:block">
+  <div class="title-box" style="max-width:700px"><span class="splash" style="right:-20px">It's free!</span>
+  <h1>Download</h1>
+  <p class="lead">Version <span data-version>0.1.0</span>. Pick your system. Every build comes straight from the GitHub releases page.</p></div>
+</div></section>
+<section style="padding-top:20px"><div class="wrap">
+  <div class="platforms">
+    <div class="panel platform">
+      <div class="head"><div class="slot" data-sprite="computer"></div><h2 style="margin:0">macOS</h2></div>
+      <p class="meta">Universal .dmg · Apple silicon and Intel</p>
+      <a class="btn lemon" href="#" data-dl="mac" data-sprite="disk">Download for macOS</a>
+    </div>
+    <div class="panel platform">
+      <div class="head"><div class="slot" data-sprite="computer"></div><h2 style="margin:0">Windows</h2></div>
+      <p class="meta">Installer .exe · Windows 10 and 11</p>
+      <a class="btn lemon" href="#" data-dl="windows" data-sprite="disk">Download for Windows</a>
+    </div>
+    <div class="panel platform">
+      <div class="head"><div class="slot" data-sprite="computer"></div><h2 style="margin:0">Linux</h2></div>
+      <p class="meta">AppImage · x64</p>
+      <a class="btn lemon" href="#" data-dl="linux" data-sprite="disk">Download for Linux</a>
+    </div>
+  </div>
+</div></section>
+<section class="band"><div class="wrap grid" style="align-items:start">
+  <div class="tip">
+    <h2>You will need</h2>
+    <ul class="req">
+      <li>Your own, bought copy of Minecraft: Java Edition installed on the same computer. The app reads its textures from there.</li>
+      <li>A replay recorded with the Flashback mod (a .zip file).</li>
+      <li>A computer with WebGL 2 graphics for ray-traced lighting.</li>
+    </ul>
+  </div>
+  <div class="tip">
+    <h2>First launch</h2>
+    <p>macOS may ask you to confirm opening an app from the internet. On Linux, mark the AppImage as executable, then double-click it.</p>
+    <p>Older versions, changelogs and bug reports are all on <a href="#" data-gh>GitHub</a>.</p>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div>
+    <p><span data-name>Replay Viewer</span> · version <span data-version>0.1.0</span> · made by Lemon Squids</p>
+    <p>Unofficial. Not affiliated with Mojang, Microsoft or Moulberry (Flashback).</p>
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.</p>
+  </div>
+  <div><p><a href="download.html">Download</a> · <a href="#" data-gh>GitHub</a></p></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

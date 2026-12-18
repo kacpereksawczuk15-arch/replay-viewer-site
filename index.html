@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Replay Viewer: 3D replay viewer</title>
+<meta name="claude:search" content="A landing page for a desktop app that plays back Flashback replay recordings of Minecraft Java Edition worlds in 3D. Styled like a blocky game menu with pixel fonts, stone buttons, original pixel art and click sounds. Links to a download page and the app's GitHub page.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html" data-sprite="lemon"><span data-name>Replay Viewer</span></a>
+  <nav>
+    <a class="btn" href="index.html" aria-current="page">Home</a>
+    <a class="btn" href="download.html">Download</a>
+    <a class="btn" href="#" data-gh>GitHub</a>
+    <button class="btn mute" type="button" aria-label="Turn sounds off"></button>
+  </nav>
+</div></header>
+<main>
+
+<section class="hero"><div class="wrap">
+  <div class="title-box">
+    <span class="splash">Free!</span>
+    <h1>Watch your replays in full 3D</h1>
+    <p class="lead"><span data-name>Replay Viewer</span> opens your Flashback recordings on your desktop and lets you fly around them, frame by frame, with real lighting and player skins.</p>
+    <div class="row">
+      <a class="btn lemon big" href="download.html" data-sprite="disk">Download</a>
+      <a class="btn big" href="#" data-gh data-sprite="computer">View on GitHub</a>
+    </div>
+    <p style="font-size:19px;color:var(--muted);margin-top:14px">Free download for macOS, Windows and Linux on GitHub. Needs your own copy of Minecraft: Java Edition.</p>
+  </div>
+  <figure class="panel shot" style="margin:0">
+    <img src="img/hero.webp" width="1399" height="872" alt="The app showing a recorded fire spreading across a wooden build at night">
+    <figcaption class="caption">A real replay playing in the current build.</figcaption>
+  </figure>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What it does</h2>
+  <div class="grid">
+    <div class="panel feat"><div class="slot" data-sprite="camera"></div><div><h3>Fly through your replays</h3><p>Free camera, follow a player, scrub the timeline tick by tick.</p></div></div>
+    <div class="panel feat"><div class="slot" data-sprite="sun"></div><div><h3>Real day and night lighting</h3><p>Sky light, torch flicker and optional ray-traced sun shadows.</p></div></div>
+    <div class="panel feat"><div class="slot" data-sprite="head"></div><div><h3>Skins and animations</h3><p>Players show their own skins, walking, swinging and sneaking.</p></div></div>
+    <div class="panel feat"><div class="slot" data-sprite="clock"></div><div><h3>Jump anywhere</h3><p>Seek to any moment of a recording without waiting for playback.</p></div></div>
+    <div class="panel feat"><div class="slot" data-sprite="disk"></div><div><h3>Everything stays local</h3><p>Your replays never leave your computer. No uploads, no accounts to view.</p></div></div>
+    <div class="panel feat"><div class="slot" data-sprite="computer"></div><div><h3>Uses your own game files</h3><p>Textures come from the copy of the game you bought. Nothing is bundled.</p></div></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>How it works</h2>
+  <ol class="steps">
+    <li class="tip"><h3>Install the app</h3><p>Grab the build for your computer from the GitHub releases page. It's free.</p></li>
+    <li class="tip"><h3>Point it at your game</h3><p>It reads textures from the Minecraft install you already own, so nothing from the game ships with the app.</p></li>
+    <li class="tip"><h3>Open a replay</h3><p>Drop in a Flashback replay file and press play.</p></li>
+  </ol>
+  <div class="row" style="justify-content:center;margin-top:34px">
+    <a class="btn lemon big" href="download.html" data-sprite="disk">Get the app</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div>
+    <p><span data-name>Replay Viewer</span> · version <span data-version>0.1.0</span> · made by Lemon Squids</p>
+    <p>Unofficial. Not affiliated with Mojang, Microsoft or Moulberry (Flashback).</p>
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. Minecraft is a trademark of Mojang AB.</p>
+  </div>
+  <div><p><a href="download.html">Download</a> · <a href="#" data-gh>GitHub</a></p></div>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
