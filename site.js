@@ -3,7 +3,7 @@
 const SITE = {
   name: "Replay Viewer",          // app name: change it here only
   version: "0.1.0",
-  github: "https://github.com/kacpereksawczuk15-arch/replay-viewer"   // the repo people download from (must be public)
+  github: "https://github.com/kacpereksawczuk15-arch/replay-viewer-site"   // the repo people download from (public repo whose Releases hold the installers)
 };
 // Every download button opens the newest release on GitHub. To link straight to a file instead,
 // use e.g. SITE.github + "/releases/latest/download/<file name>".
